@@ -1,0 +1,164 @@
+Script started on 2026-12-13 16:33:37+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="172" LINES="54"]
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# cat [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# head [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# head linux-log-analyzer/logs/application.log linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C-linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C4linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# head -4 linux-log-analyzer/logs/application.log[1P linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C1 linux-log-analyzer/logs/application.log[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l2026-12-13 09:00:00 INFO Application started
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# tail [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# tail -2 [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# tail -f [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+2026-12-13 10:00:00 INFO New user registered
+q
+ex  ^[[A    ^Z
+[1]+  Stopped                 tail -f linux-log-analyzer/logs/application.log
+]0;root@vbox:~/project2[?2004h[root@vbox project2]#  grep "ERROR" [7mlinux-log-analyzer/logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clinux-log-analyzer/logs/application.log
+[?2004l2026-12-13 09:20:00 [01;31m[KERROR[m[K Database connection failed
+2026-12-13 09:35:00 [01;31m[KERROR[m[K Application crashed
+2026-12-13 09:45:00 [01;31m[KERROR[m[K Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]#  grep "ERROR" linux-log-analyzer/logs/application.log[C[C[C[C[1P[1P[1P[1P[1P[1@W[1@A[1@R[1@N[1@I[1@N[1@G
+[?2004l2026-12-13 09:10:00 [01;31m[KWARNING[m[K High memory usage
+2026-12-13 09:30:00 [01;31m[KWARNING[m[K Disk space running low
+]0;root@vbox:~/project2[?2004h[root@vbox project2]#  grep "WARNING" linux-log-analyzer/logs/application.log[1P[1P[1P[1P[1P[1P[1P[1@I[1@N[1@F[1@O
+[?2004l2026-12-13 09:00:00 [01;31m[KINFO[m[K Application started
+2026-12-13 09:05:00 [01;31m[KINFO[m[K User logged in
+2026-12-13 09:15:00 [01;31m[KINFO[m[K Database connected
+2026-12-13 09:25:00 [01;31m[KINFO[m[K User logged out
+2026-12-13 09:40:00 [01;31m[KINFO[m[K Application restarted
+2026-12-13 10:00:00 [01;31m[KINFO[m[K New user registered
+]0;root@vbox:~/project2[?2004h[root@vbox project2]#  grep "INFO" linux-log-analyzer/logs/application.log[C[C[C[C[C[1P[1P[1P[1P[1@i[1@n[1@o[1@f[1P[1P[1@f[1@o[1@ [1@-[1@i[1@ 
+[?2004l2026-12-13 09:00:00 [01;31m[KINFO[m[K Application started
+2026-12-13 09:05:00 [01;31m[KINFO[m[K User logged in
+2026-12-13 09:15:00 [01;31m[KINFO[m[K Database connected
+2026-12-13 09:25:00 [01;31m[KINFO[m[K User logged out
+2026-12-13 09:40:00 [01;31m[KINFO[m[K Application restarted
+2026-12-13 10:00:00 [01;31m[KINFO[m[K New user registered
+]0;root@vbox:~/project2[?2004h[root@vbox project2]#  grep  -i "info" linux-log-analyzer/logs/application.log[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K-i "warning" linux-log-analyzer/logs/
+application.log       .application.log.swp  
+[root@vbox project2]#  grep -i "warning" linux-log-analyzer/logs/application.log 
+[?2004l2026-12-13 09:10:00 [01;31m[KWARNING[m[K High memory usage
+2026-12-13 09:30:00 [01;31m[KWARNING[m[K Disk space running low
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# [7mgrep -c "ERROR" logs/application.log[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgrep -c "ERROR" logs/application.log
+[?2004lgrep: logs/application.log: No such file or directory
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# grep -c "ERROR" logs/application.log[C[C[C[C[C[Clogs/application.loginux-log-analyzer/logs/application.log
+[?2004l3
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# wc -l linux-log-analyzer/logs/application.log 
+[?2004l11 linux-log-analyzer/logs/application.log
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# wc -l linux-log-analyzer/logs/application.log [C[1P[1@w
+[?2004l62 linux-log-analyzer/logs/application.log
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# wc -w linux-log-analyzer/logs/application.log [1P[1@c
+[?2004l506 linux-log-analyzer/logs/application.log
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# wc -c linux-log-analyzer/logs/application.log [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cw[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cl[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgrep -c "ERROR" linux-log-analyzer/logs/application.log[19Pogs/application.log | wc -l
+[?2004lgrep: logs/application.log: No such file or directory
+0
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# grep -c "ERROR" logs/application.log | wc -l[C
+linux-log-analyzer/ session_log.txt     
+[root@vbox project2]# grep -c "ERROR" logs/application.log | wc -l[C[1@l[18@inux-log-analyzer/
+[?2004l1
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# grep -c "ERROR" linux-log-analyzer/logs/application.log | wc -l[C[C[1P[1P[1P
+[?2004l3
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# awk '{print $`[K1}' linux-log-analyzer/logs/application.log 
+[?2004l2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+2026-12-13
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# awk '{print $1}' linux-log-analyzer/logs/application.log [1P[1@2
+[?2004l09:00:00
+09:05:00
+09:10:00
+09:15:00
+09:20:00
+09:25:00
+09:30:00
+09:35:00
+09:40:00
+09:45:00
+10:00:00
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# sed -n "[K'/errr[Kor/[K[K[K[K[K[KERROR/p' linux-log-analyzer/logs/application.log 
+[?2004l2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:45:00 ERROR Authentication failed
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# [Ksed 'p[Kc[Ks/EROOR[K[K[KROR/CRITICAL/'[K' linux-log-analyzer/logs/application.log 
+[?2004l2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 CRITICAL Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 CRITICAL Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 CRITICAL Authentication failed
+2026-12-13 10:00:00 INFO New user registered
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# exit
+[?2004lexit
+There are stopped jobs.
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# ls
+[?2004l[0m[01;34mlinux-log-analyzer[0m  session_log.txt
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# se[K[Kmv session_log.txt linux-log-analyzer/
+[?2004l]0;root@vbox:~/project2[?2004h[root@vbox project2]# ls
+[?2004l[0m[01;34mlinux-log-analyzer[0m
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# tree linux-log-analyzer/
+[?2004l[01;34mlinux-log-analyzer/[0m
+├── [01;34mlogs[0m
+│   └── application.log
+├── README.md
+├── [01;34mreports[0m
+└── session_log.txt
+
+2 directories, 3 files
+]0;root@vbox:~/project2[?2004h[root@vbox project2]# pwd
+[?2004l/root/project2
+]0;root@vbox:~/project2[?2004h[root@vbox 

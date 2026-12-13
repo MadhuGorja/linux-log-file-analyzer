@@ -1,0 +1,11 @@
+2026-12-13 09:00:00 INFO Application started
+2026-12-13 09:05:00 INFO User logged in
+2026-12-13 09:10:00 WARNING High memory usage
+2026-12-13 09:15:00 INFO Database connected
+2026-12-13 09:20:00 ERROR Database connection failed
+2026-12-13 09:25:00 INFO User logged out
+2026-12-13 09:30:00 WARNING Disk space running low
+2026-12-13 09:35:00 ERROR Application crashed
+2026-12-13 09:40:00 INFO Application restarted
+2026-12-13 09:45:00 ERROR Authentication failed
+2026-12-13 10:00:00 INFO New user registered
