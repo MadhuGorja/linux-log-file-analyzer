@@ -130,3 +130,6 @@ After completing this project, I gained practical experience in:
 - Identify repeated log messages using sort and uniq.
 - Generate automated log analysis reports.
 - Develop a Bash script to automate the analysis process.
+
+
+<img width="179" height="97" alt="Screenshot 2026-12-13 214814" src="https://github.com/user-attachments/assets/a42c1104-864a-42d4-b1fc-bb59fb2c8942" />
